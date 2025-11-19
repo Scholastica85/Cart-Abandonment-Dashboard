@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Abandonment Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="Dashboard">
+      <!-- SideBar -->
+      <div class="sideBar">
+        <div class="sideBar-content">
+          <div class="logo-container">
+            <span class="material-symbols-outlined padded-icons">
+              dashboard
+            </span>
+            <span class="items">Dashboard </span>
+          </div>
+
+          <div class="menu-content">
+            <div class="menu-item">
+              <span class="material-symbols-outlined padded-icons">add_shopping_cart</span>
+              <span class="items">Orders</span>
+            </div>
+            <div class="menu-item">
+              <span class="material-symbols-outlined padded-icons">
+                payments
+              </span>
+              <span class="items">Coupons</span>
+            </div>
+            <div class="menu-item">
+              <span class="material-symbols-outlined padded-icons">
+                menu_book
+              </span>
+              <span class="items">Reports</span>
+            </div>
+            <div class="menu-item">
+              <span class="material-symbols-outlined padded-icons">
+                rubric
+              </span>
+              <span class="items">Status</span>
+            </div>
+            <div class="menu-item">
+              <span class="material-symbols-outlined padded-icons">extension</span>
+              <span class="items">Extensions</span>
+            </div>
+            <div class="menu-item active">
+              <span class="material-symbols-outlined padded-icons">shopping_cart_off</span>
+              <span class="items">Cart Abandonment</span>
+            </div>
+            <div class="settings">
+              <span class="material-symbols-outlined padded-icons padded-icons">
+                settings
+              </span>
+              <span class="items">Settings</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Content Area -->
+      <div class="contentArea">
+        <div class="contentheader">
+          <div class="titleheader">
+            <h2>Cart Abandonment Recovery</h2>
+          </div>
+          <div class="titlenavs">
+            <a href="#">Reports</a>
+            <a href="#">Follow-Up Emails</a>
+            <a href="#">Settings</a>
+          </div>
+        </div>
+
+        <div class="recoveableBar">
+          <div class="day-time-container">
+            <div class="dayContainer">
+              <span>Today</span>
+              <span>Yesterday</span>
+              <span>Last Week</span>
+              <span>Last Month</span>
+            </div>
+
+            <div class="timeContainer">
+              <span>2025-10-22</span>
+              <span>2025-10-21</span>
+              <button>Custom Filter</button>
+            </div>
+          </div>
+          <div class="recoverableOrder-container">
+            <div class="recoverableOder">
+              <div class="reoverTitle">
+                <h3>Recoverable Order</h3>
+              </div>
+              <div class="recoverContent">
+                <span>52</span>
+                <span class="spanDescription">Total Recoverable Orders.</span>
+              </div>
+            </div>
+            <div class="recoveredOrder">
+              <div class="reoverTitle">
+                <h3>Recovered Order</h3>
+              </div>
+              <div class="recoverContent">
+                <span>32</span>
+                <span class="spanDescription">Total Recovered Orders.</span>
+              </div>
+            </div>
+            <div class="lostOrder">
+              <div class="reoverTitle">
+                <h3>Lost Order</h3>
+              </div>
+              <div class="recoverContent">
+                <span>51</span>
+                <span class="spanDescription">Total Lost Orders.</span>
+              </div>
+            </div>
+          </div>
+          <div class="recoverableRevenue-container">
+            <div class="recoverableOder">
+              <div class="reoverTitle">
+                <h3>Recoverable Revenue</h3>
+              </div>
+              <div class="recoverContent">
+                <span>$15,878.10</span>
+                <span class="spanDescription">Total Recoverable Revenue.</span>
+              </div>
+            </div>
+            <div class="recoveredOrder">
+              <div class="reoverTitle">
+                <h3>Recovered Revenue</h3>
+              </div>
+              <div class="recoverContent">
+                <span>$8,889.93</span>
+                <span class="spanDescription">Total Recovered Revenue.</span>
+              </div>
+            </div>
+            <div class="lostOrder">
+              <div class="reoverTitle">
+                <h3>Recovery Rate</h3>
+              </div>
+              <div class="recoverContent">
+                <span>23.36%</span>
+                <span class="spanDescription"
+                  >Total Percentage of Recovered Order after Abandonment.</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="live-cart-feeds">
+          <div class="cardFeed-header">
+            <h3>Live Cart Feed</h3>
+            <div class="feedSearch">
+              <input
+                type="text"
+                placeholder="Search by customers name or email"
+              />
+              <span class="material-symbols-outlined"> search </span>
+            </div>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>S/N</th>
+                  <th>EMAIL</th>
+                  <th>PRODUCT ON CART</th>
+                  <th>AMOUNT</th>
+                  <th>STATUS</th>
+                  <th>DATE</th>
+                  <th>ACTION</th>
+                </tr>
+                <tbody>
+                  <!-- 1 -->
+                  <tr>
+                    <td>01</td>
+                    <td>isaac246@gmail.com</td>
+                    <td>15</td>
+                    <td>$149.99</td>
+                    <td class="completed">Completed</td>
+                    <td>11/08/2025</td>
+                    <td>
+                      <span class="material-symbols-outlined visibility">visibility</span>
+                      <span class="material-symbols-outlined close">close_small</span>
+                    </td>
+                  </tr>
+                  <!-- 2 -->
+                   <tr>
+                    <td>02</td>
+                    <td>chidiogo456@gmail.com</td>
+                    <td>8</td>
+                    <td>$159.99</td>
+                    <td class="tdrecover">Recoverable</td>
+                    <td>15/09/2025</td>
+                    <td>
+                      <span class="material-symbols-outlined visibility">visibility</span>
+                      <span class="material-symbols-outlined close">close_small</span>
+                    </td>
+                  </tr>
+
+                  <!-- 3 -->
+                   <tr>
+                    <td>03</td>
+                    <td>tomjoe456@gmail.com</td>
+                    <td>15</td>
+                    <td>$160.99</td>
+                    <td class="Abandon">Abandon</td>
+                    <td>8/10/2025</td>
+                    <td>
+                      <span class="material-symbols-outlined visibility">visibility</span>
+                      <span class="material-symbols-outlined close">close_small</span>
+                    </td>
+                  </tr>
+                  <!-- 4 -->
+                   <tr>
+                    <td>04</td>
+                    <td>adrin95456@gmail.com</td>
+                    <td>10</td>
+                    <td>$260.99</td>
+                    <td class="tdactive">Active</td>
+                    <td>9/10/2025</td>
+                    <td>
+                      <span class="material-symbols-outlined visibility">visibility</span>
+                      <span class="material-symbols-outlined close">close_small</span>
+                    </td>
+                  </tr>
+
+                  <!-- 5 -->
+                   <tr>
+                    <td>05</td>
+                    <td>chris95456@gmail.com</td>
+                    <td>12</td>
+                    <td>$180.99</td>
+                    <td class="completed">Completed</td>
+                    <td>20/10/2025</td>
+                    <td>
+                      <span class="material-symbols-outlined visibility">visibility</span>
+                      <span class="material-symbols-outlined close">close_small</span>
+                    </td>
+                  </tr>
+
+                  
+                </tbody>
+                
+              </thead>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
